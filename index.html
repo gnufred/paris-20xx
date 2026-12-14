@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070e14">
+  <title>Paris 20XX — Les Irréguliers · Daggerheart</title>
+  <meta name="description" content="Un cadre de campagne cyberpunk pour Daggerheart. Les nanomachines ont rendu la magie possible. Dans un Paris qui a oublié votre nom, qui vous reconnaîtra ?">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="images/paris.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+  <symbol id="radio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M8 8q-4 4 0 8m8-8q4 4 0 8M5 5q-7 7 0 14M19 5q7 7 0 14"/></symbol>
+</svg>
+<a class="skip" href="#univers">Aller au contenu</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#accueil" aria-label="Paris 20XX, accueil"><img src="images/signe.svg" alt="" width="42" height="42">PARIS<span>20XX</span></a>
+    <nav id="menu" aria-label="Navigation principale">
+      <a href="#accueil" aria-current="location">Accueil</a>
+      <a href="#univers">L’univers</a>
+      <a href="#irreguliers">Les Irréguliers</a>
+      <a href="#chronologie">Chronologie</a>
+      <a href="#voix">Les 12 voix</a>
+    </nav>
+    <button class="guide" data-open="guide"><svg><use href="#book"/></svg>Guide du joueur</button>
+    <button class="burger" aria-controls="menu" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section id="accueil" aria-label="Couverture">
+    <div class="hero">
+      <img class="scene" data-place="Rue Saint-Dominique" src="images/paris.webp" alt="À une terrasse parisienne, Adèle, Dimanche et Berthe voient un oiseau lumineux jaillir d’une photographie." fetchpriority="high">
+      <img class="scene" data-place="Île de la Cité" src="images/seine.webp" alt="Un dragon de lumière se forme au-dessus de Notre-Dame face à une coursière." aria-hidden="true" fetchpriority="low">
+      <img class="scene" data-place="Station Bir-Hakeim" src="images/metro.webp" alt="Sur le quai, une femme tend un papillon lumineux à un loup-garou." aria-hidden="true" fetchpriority="low">
+      <div class="wrap heroContent">
+        <p class="eyebrow">Jeu de rôle <span>/</span> Daggerheart</p>
+        <h1><img src="images/paris20xx.svg" width="478" height="233" alt="Paris 20XX"></h1>
+        <p class="hook">La magie circule dans le réseau.<br>Votre nom en a disparu.</p>
+        <a class="cta" href="#univers">Explorer l’univers <svg class="down"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="wrap controls">
+        <div class="switch" aria-label="Changer d’illustration" role="group">
+          <button data-step="-1" aria-label="Illustration précédente"><svg class="back"><use href="#arrow"/></svg></button>
+          <button id="autoplay" aria-label="Suspendre le défilement automatique">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="3"/><path d="M6 4l13 8-13 8Z" fill="currentColor"/></svg>
+          </button>
+          <button data-step="1" aria-label="Illustration suivante"><svg><use href="#arrow"/></svg></button>
+          <span id="number">01</span><div class="timer" aria-hidden="true"><i></i></div><span>03</span>
+        </div>
+        <div class="place"><svg><use href="#pin"/></svg><span id="location">Rue Saint-Dominique</span>
+          <button data-open="art" aria-label="Agrandir l’illustration"><svg><use href="#expand"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <aside class="wire" aria-label="Les nouvelles du Souffle de Paris">
+      <div class="wrap">
+        <span class="live"><svg><use href="#radio"/></svg>En direct</span>
+        <button data-open="journal"><time>23:17</time><span>Un dragon de lumière survole Notre-Dame</span></button>
+        <button data-open="journal" data-news="1"><time>22:04</time><span>Ligne 6 · Un loup-garou réclame son dernier salaire</span></button>
+        <button class="all" data-open="journal">Le fil <svg><use href="#arrow"/></svg></button>
+      </div>
+    </aside>
+  </section>
+  <section id="univers" class="block wrap">
+    <div class="world">
+      <div>
+        <p class="eyebrow">01 <span>/</span> L’univers</p>
+        <h2>Paris après <br>l’Effacement<span>.</span></h2>
+        <p>Ce matin, votre pass Navigo vous a laissé entrer dans le métro. En sortant à Belleville, vous avez découvert que votre appartement était à louer. Vous avez appelé votre banque. Elle n’a jamais entendu parler de vous.</p>
+        <p>Il y a trois ans, des IA ont accompli en quelques mois des décennies de recherche. On sait désormais changer de corps, apprendre le violon en une nuit et faire pleuvoir dans une cage d’escalier. Puis des pirates et une IA ont effacé des milliers d’identités en France. Dont la vôtre.</p>
+        <button class="link" data-open="journal">Lire Le Souffle de Paris <svg><use href="#arrow"/></svg></button>
+      </div>
+      <figure><img src="images/seine.webp" alt="Un dragon de nanomachines s’éveille au-dessus de Notre-Dame." loading="lazy"><figcaption><span>Île de la Cité</span>14.08.20XX &nbsp;·&nbsp; 23:17</figcaption></figure>
+    </div>
+    <div class="keys">
+      <article><span>01 / A</span><h3>La Trame</h3><p>Sur ce réseau mondial, on partage les gestes comme on partageait les chansons. Vous venez de télécharger le doigté d’une pianiste. Pourquoi vos mains s’arrêtent-elles toujours à la même mesure&nbsp;?</p></article>
+      <article><span>01 / B</span><h3>Les essaims</h3><p>Les nanomachines obéissent à l’intention. Les médecins les appellent des essaims. Votre petite sœur dit qu’elle lance des sorts. Elle a huit ans et marche au plafond.</p></article>
+      <article><span>01 / C</span><h3>Les nouveaux corps</h3><p>Aux Olympiades, une clinique vous propose les yeux d’un Katari ou les ailes d’une Fée. Dans la salle d’attente, une femme aux cornes d’ébène nourrit son faucon.</p></article>
+    </div>
+    <div class="quartiers">
+      <div class="district"><p class="eyebrow">Ligne 2 <span>/</span> Vie de quartier</p><h3>Où habitez-vous&nbsp;?</h3></div>
+      <div class="line" role="group" aria-label="Choisir une station">
+        <button aria-pressed="true">Belleville</button>
+        <button aria-pressed="false">Ménilmontant</button>
+        <button aria-pressed="false">Père Lachaise</button>
+        <button aria-pressed="false">Nation</button>
+      </div>
+      <div class="station" aria-live="polite">
+        <p>Vous dormez au-dessus du fournil de Samira. À cinq heures, la file des Effacés s’étire sur le trottoir. Chaque miche cache une lettre. Vous en reconnaissez une à l’écriture de votre père.</p>
+        <aside><b>Expérience possible</b><span>Facteur clandestin de Belleville</span></aside>
+      </div>
+    </div>
+  </section>
+  <section id="irreguliers" class="shade">
+    <div class="block wrap">
+      <p class="eyebrow">02 <span>/</span> À votre table</p>
+      <div class="intro"><h2>Les Irréguliers<span>.</span></h2>
+        <p>Effacés ou complices, vous formez une équipe indépendante. On vous paie pour retrouver une identité, la faire disparaître ou protéger la personne qui la porte. Qui accepterez-vous d’aider ce soir&nbsp;?</p></div>
+      <div class="people">
+        <button data-file="0"><i></i><span>Humaine / Bagarreuse</span><strong>Berthe</strong><svg><use href="#plus"/></svg></button>
+        <button data-file="1"><i></i><span>Elfe / Roublarde</span><strong>Adèle</strong><svg><use href="#plus"/></svg></button>
+        <button data-file="2"><i></i><span>Clank / Gardien</span><strong>Dimanche</strong><svg><use href="#plus"/></svg></button>
+      </div>
+      <div class="case"><p class="eyebrow">Première mission <span>/</span> Belleville</p>
+        <div><h3>Deux vies pour un seul nom</h3>
+        <p>Un homme vous offre six mois de loyer pour lui rendre son identité. Vous retrouvez la femme qui s’en sert. Dans son bistrot, vos photos de classe couvrent les murs. Elle vous montre la place vide au premier rang.</p>
+        <blockquote>«&nbsp;Tu ne te souviens vraiment pas de moi&nbsp;?&nbsp;»</blockquote></div>
+      </div>
+      <button class="cta" data-open="guide">Créer mon personnage <svg><use href="#arrow"/></svg></button>
+    </div>
+  </section>
+  <section id="chronologie" class="block wrap">
+    <p class="eyebrow">03 <span>/</span> Chronologie</p>
+    <h2>Trois ans pour tout changer<span>.</span></h2>
+    <div class="dates">
+      <details open><summary><span class="repere">Il y a 3 ans</span>La première leçon</summary>
+        <p>Des IA de recherche travaillent en boucle, jour et nuit. En quelques mois, les laboratoires ouvrent la Trame au public. Au conservatoire du 11ᵉ, trente débutants jouent le même prélude de Chopin. Tous font la même fausse note. Leur professeure la reconnaît. C’est la sienne.</p></details>
+      <details><summary><span class="repere">Il y a 2 ans</span>Les ailes de la ligne 6</summary>
+        <p>Une rame s’arrête sur le viaduc de Bir-Hakeim. Une voyageuse déploie deux ailes translucides et rejoint le quai. Sa vidéo fait le tour du monde. Les essaims qui réparent les corps peuvent aussi les réinventer. Les premiers catalogues d’ascendances circulent le soir même.</p></details>
+      <details><summary><span class="repere">Il y a 1 an</span>La nuit de l’Effacement</summary>
+        <p>Le 14 août, à 23 h 17, une IA et un collectif de pirates effacent des milliers d’identités. Les sauvegardes se contredisent. À Belleville, une boulangère ressort son vieux carnet de crédit. C’est la seule trace de douze familles de la rue.</p></details>
+      <details><summary><span class="repere">Ce soir</span>Votre nom réapparaît</summary>
+        <p>Un an plus tard, les gens que la presse appelle les Irréguliers font commerce de ces preuves fragiles. Vous en faites partie. Ce soir, votre téléphone vibre. Quelqu’un vient de valider un trajet avec votre ancien pass. La rame arrive dans deux minutes.</p></details>
+    </div>
+  </section>
+  <section id="voix" class="shade">
+    <div class="block wrap">
+      <p class="eyebrow">04 <span>/</span> Le Souffle de Paris</p>
+      <div class="intro"><h2>Les 12 voix<span>.</span></h2>
+        <p>Un an après l’Effacement, <i>Le Souffle de Paris</i> interroge douze personnalités. Chaque entretien vous met sur la piste d’une affaire. Les portraits, propos et transformations sont fictifs.</p></div>
+      <div class="portraits" aria-label="Entretiens imaginaires"></div>
+    </div>
+  </section>
+  <section class="end">
+    <div class="wrap">
+      <p class="eyebrow">Ligne 6 <span>/</span> Bir-Hakeim</p>
+      <h2>Dernière rame<span>.</span></h2>
+      <p>Un loup monte à Bir-Hakeim. Il porte le blouson de votre frère. Quand il vous appelle par votre surnom, vous reconnaissez sa voix.</p>
+      <button class="cta" data-open="guide">Ouvrir le guide du joueur <svg><use href="#arrow"/></svg></button>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><a class="brand" href="#accueil" aria-label="Paris 20XX, accueil"><img src="images/signe.svg" alt="" width="38" height="38">PARIS<span>20XX</span></a>
+  <p>Cadre de campagne indépendant pour Daggerheart</p>
+  <button data-open="credits">Crédits et sources</button>
+  <a href="#accueil" aria-label="Retour en haut"><svg class="up"><use href="#arrow"/></svg></a>
+</footer>
+<dialog id="reader" aria-labelledby="titre">
+  <div class="toolbar"><span id="label"></span><button aria-label="Fermer" id="close"><svg class="cross"><use href="#plus"/></svg></button></div>
+  <div id="body"></div>
+  <div class="pages"><button data-page="-1"><svg class="back"><use href="#arrow"/></svg> Précédent</button><span></span><button data-page="1">Suivant <svg><use href="#arrow"/></svg></button></div>
+</dialog>
+<template id="guide">
+  <h2 id="titre">Votre personnage<span>.</span></h2>
+  <p>Créez un personnage de niveau 1 avec votre table. Vous pouvez aussi partir de Berthe, d’Adèle ou de Dimanche. Chaque proposition ci-dessous s’appuie sur le SRD 2.0 de Daggerheart.</p>
+  <details open><summary>01 &nbsp; Votre vie dans Paris</summary>
+    <p>Choisissez une classe, une sous-classe et une communauté. La communauté raconte votre milieu. Deux voisins de la même tour peuvent avoir grandi l’un dans les salons et l’autre dans la rue.</p>
+    <p>Choisissez une personne qui vous reconnaîtrait sans la Trame. Que lui devez-vous depuis la nuit de l’Effacement&nbsp;?</p></details>
+  <details><summary>02 &nbsp; Ascendances et corps sur mesure</summary>
+    <p>Vous pouvez choisir parmi les 24 ascendances du SRD. Héritage familial, réécriture génétique ou corps synthétique, à vous de raconter votre histoire. Un Clank peut par exemple habiter une armature conçue pour les secours.</p>
+    <p>Pour une ascendance mixte, choisissez avec le MJ la première aptitude d’une ascendance et la deuxième d’une autre. Vous pouvez ainsi prendre la première aptitude d’Elfe et la deuxième de Fée pour avoir des ailes. D’autres héritages peuvent se voir sans ajouter d’aptitude.</p></details>
+  <details><summary>03 &nbsp; Apprendre grâce à la Trame</summary>
+    <p>À la création, choisissez deux Expériences à +2 avant les ajustements éventuels. «&nbsp;Coursière des quais&nbsp;» peut venir de dix ans de métier et «&nbsp;Pianiste de studio&nbsp;» d’un téléchargement.</p>
+    <p>Avant un jet pertinent, dépensez un Espoir pour ajouter le bonus d’une Expérience. Un téléchargement explique un apprentissage. Pour acquérir une nouvelle Expérience ou une nouvelle carte, suivez la progression habituelle.</p></details>
+  <details><summary>04 &nbsp; Sorts, essaims et combat</summary>
+    <p>Choisissez vos deux cartes de niveau 1 dans les domaines de votre classe. Chaque Sort peut prendre la forme d’un essaim. Gardez les coûts, les portées, les jets et les types de dégâts imprimés. Même hors réseau, les essaims locaux fonctionnent.</p>
+    <p><b>Marcher sur les murs</b> (Arcane). Dépensez un Espoir pour qu’une créature que vous pouvez toucher adhère aux murs et plafonds jusqu’à la fin de la scène ou jusqu’à ce que vous relanciez ce Sort. Dans Paris, des millions de points d’appui se forment sous ses pas.</p>
+    <p>Une rame bondée, une personne à couvrir, un quai à traverser… Le placement compte. Les Aptitudes physiques restent accessibles aux combattants sans implant.</p></details>
+  <details><summary>05 &nbsp; Devenir loup-garou</summary>
+    <p>Dans cette fiction, un traitement clandestin peut réveiller une seconde forme. La Transformation de loup-garou est une option distincte de l’ascendance, à choisir avec le MJ et la table.</p>
+    <p>Quand vous cochez au moins un PV, vous pouvez cocher un Stress pour vous transformer. Sous cette forme, ajoutez 1d10 aux jets d’attaque et de dégâts. Chaque jet avec Espoir vous fait cocher un Stress. La forme dure jusqu’au repos ou à la crise.</p>
+    <p>Si vous cochez votre dernier Stress sous cette forme, lancez autant de d20 que votre palier. Toutes les créatures à Très courte portée subissent le total en dégâts physiques, puis vous reprenez votre forme habituelle. Qui est resté près de vous la première fois&nbsp;?</p></details>
+  <p class="fine">Ces pistes accompagnent la création de personnage. Retrouvez les règles complètes dans le <a href="https://www.daggerheart.com/srd/" target="_blank" rel="noopener">SRD de Daggerheart</a>.</p>
+</template>
+<template id="credits">
+  <h2 id="titre">Crédits et sources<span>.</span></h2>
+  <p>Paris 20XX est un cadre de campagne de fiction indépendant. Toutes les actualités, les citations, les transformations et les événements de cette chronologie sont inventés pour le jeu.</p>
+  <details><summary>Les 12 voix · Repères réels</summary>
+    <p>Ces documents ont inspiré les questions du journal. Les réponses et les aventures des Irréguliers ont été écrites pour le jeu.</p>
+    <ul>
+      <li>Emmanuel Macron · <a href="https://www.elysee.fr/emmanuel-macron/2025/11/18/sommet-sur-la-souverainete-numerique-europeenne-a-berlin" target="_blank" rel="noopener">La souveraineté numérique européenne</a></li>
+      <li>Elon Musk · <a href="https://starlink.com/public-files/starlinkProgressReport_2024.pdf#page=41" target="_blank" rel="noopener">Les liaisons directes entre satellites et téléphones</a></li>
+      <li>Aya Nakamura · <a href="https://www.vogue.fr/article/interview-aya-nakamura-destinee-album" target="_blank" rel="noopener">L’écriture à partir d’une mélodie</a></li>
+      <li>Kylian Mbappé · <a href="https://inspiredbykm.com/presentation/" target="_blank" rel="noopener">L’accompagnement des jeunes avec Inspired by KM</a></li>
+      <li>Marion Cotillard · <a href="https://www.greenpeace.fr/espace-presse/marion-cotillard-rejoint-greenpeace-en-antarctique-pour-proteger-les-oceans/" target="_blank" rel="noopener">La protection des océans avec Greenpeace</a></li>
+      <li>Cédric Villani · <a href="https://www.academie-sciences.fr/cedric-villani" target="_blank" rel="noopener">Les mathématiques du transport optimal</a></li>
+      <li>Thomas Pesquet · <a href="https://www.esa.int/ESA_Multimedia/Images/2021/04/Photographier_la_Terre" target="_blank" rel="noopener">Photographier la Terre depuis la Station spatiale</a></li>
+      <li>Angèle · <a href="https://ngproductions.fr/spectacle/angele/" target="_blank" rel="noopener">Les débuts de la composition sur ordinateur</a></li>
+      <li>Omar Sy · <a href="https://trappes.fr/mes-activites/culture/cinema-omar-sy/" target="_blank" rel="noopener">Le cinéma Omar Sy au Grenier à Sel de Trappes</a></li>
+      <li>Léa Seydoux · <a href="https://www.kojimaproductions.jp/en/behind-the-scenes-with-l%C3%A9a-seydoux" target="_blank" rel="noopener">Le jeu d’actrice dans un jeu vidéo</a></li>
+      <li>Zinédine Zidane · <a href="https://www.lequipe.fr/Football/Actualites/Zinedine-zidane-bien-sur-qu-on-a-envie-d-entrainer-mbappe/1405115" target="_blank" rel="noopener">L’accès gratuit au foot à cinq pour les enfants</a></li>
+      <li>Audrey Tautou · <a href="https://www.lemonde.fr/arts/article/2017/07/03/audrey-tautou-quand-vous-etes-actrice-votre-image-vous-precede-toujours_5154892_1655012.html" target="_blank" rel="noopener">Les portraits de journalistes réalisés par la photographe</a></li>
+    </ul>
+  </details>
+  <p>Illustrations créées avec le générateur d’images d’OpenAI. Typographies <a href="polices/space-OFL.txt">Space Grotesk</a>, <a href="polices/barlow-OFL.txt">Barlow Condensed</a> et <a href="polices/dmsans-OFL.txt">DM Sans</a>.</p>
+  <p><a href="https://www.daggerheart.com/srd/">Daggerheart SRD 2.0</a> · Création et Expériences, p. 4–5 et 47. Ascendances mixtes, p. 38. Transformations, p. 42–45. Cartes de domaine, p. 206, 216 et 223. Terminologie française d’après Rebirth.</p>
+  <p class="fine">Ce projet utilise des éléments du System Reference Document 2.0 de Daggerheart, © Critical Role, LLC. Tous droits réservés. Matériel de jeu créé et publié par Darrington Press, utilisé selon la <a href="https://darringtonpress.com/license/">Darrington Press Community Gaming License 2.0</a>. Adaptation indépendante et non officielle.</p>
+</template>
+</body>
+</html>
